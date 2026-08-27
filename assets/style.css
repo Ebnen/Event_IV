@@ -449,3 +449,182 @@ a:focus-visible, button:focus-visible, input:focus-visible{
 @media (prefers-reduced-motion: reduce){
   *{animation:none !important; transition:none !important;}
 }
+
+/* ---------- Meet & Greet page ---------- */
+.meet-page{
+  padding:72px 0 88px;
+  background:
+    radial-gradient(circle at 18% 20%, #fff7df 0, #f3ead7 44%, #efe2ca 100%);
+}
+.mg-frame{
+  max-width:980px;
+  margin:0 auto;
+  background:#1b1b1b;
+  border:4px solid #2f2f2f;
+  box-shadow:
+    inset 0 0 0 2px #4a4a4a,
+    0 20px 45px rgba(20,38,61,0.26);
+  padding:18px;
+}
+.mg-card{
+  background:#f9f3e8;
+  border:2px solid #be9b61;
+  color:#1f1b16;
+}
+.mg-header{
+  text-align:center;
+  padding:34px 28px 18px;
+  border-bottom:1px solid #c4a66f;
+}
+.mg-script{
+  font-family:"Brush Script MT", "Lucida Handwriting", cursive;
+  font-size:4.3rem;
+  line-height:0.95;
+  color:#b68b3f;
+}
+.mg-kicker{
+  margin-top:6px;
+  text-transform:uppercase;
+  letter-spacing:0.18em;
+  font-weight:600;
+  font-size:0.83rem;
+}
+.mg-title-row{
+  display:grid;
+  grid-template-columns:minmax(0, 1fr) 270px;
+  gap:30px;
+  padding:30px 36px 18px;
+}
+.mg-title{
+  margin:0;
+  font-family:var(--display);
+  font-size:clamp(2rem, 4vw, 3.1rem);
+  color:#121212;
+  text-transform:uppercase;
+}
+.mg-subtitle{
+  text-transform:uppercase;
+  letter-spacing:0.09em;
+  font-weight:600;
+  font-size:1.15rem;
+}
+.mg-intro{
+  margin-top:14px;
+  max-width:46ch;
+  font-size:1rem;
+  color:#3d362d;
+}
+.mg-fee-box{
+  align-self:start;
+  background:#121212;
+  border:3px solid #be9b61;
+  border-radius:9px;
+  color:#f2dba8;
+  text-align:center;
+  padding:20px 16px;
+}
+.mg-fee{
+  font-family:var(--display);
+  font-size:3rem;
+  line-height:1;
+}
+.mg-fee-label{
+  margin-top:8px;
+  text-transform:uppercase;
+  letter-spacing:0.12em;
+  font-weight:600;
+}
+.mg-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:34px;
+  padding:0 36px 30px;
+}
+.mg-block{
+  margin-top:24px;
+}
+.mg-block h2{
+  margin-bottom:8px;
+  border-bottom:1px solid #c7ab77;
+  padding-bottom:6px;
+  color:#a1762c;
+  font-size:1.82rem;
+  font-weight:500;
+  text-transform:uppercase;
+  letter-spacing:0.03em;
+}
+.mg-block p,
+.mg-block li,
+.mg-block small{
+  color:#241f1a;
+  font-size:1.03rem;
+}
+.mg-block p{
+  margin:10px 0;
+}
+.mg-block p span{
+  text-transform:uppercase;
+  font-weight:600;
+  letter-spacing:0.03em;
+}
+.mg-package{
+  border:1px solid #c5a76f;
+  border-radius:8px;
+  padding:16px 18px;
+  background:#fdf8ed;
+}
+.mg-package h3{
+  font-size:1.3rem;
+  margin-bottom:8px;
+}
+.mg-package ul,
+.mg-terms{
+  padding-left:20px;
+}
+.mg-note{
+  margin-top:14px;
+  border:1px solid #c5a76f;
+  border-radius:6px;
+  background:#fdf8ed;
+  text-align:center;
+  font-size:0.94rem;
+  padding:12px;
+}
+.mg-sign span{
+  display:inline-block;
+  min-width:132px;
+}
+.mg-footer{
+  background:#121212;
+  color:#f0ddb3;
+  border-top:2px solid #b7955a;
+  display:grid;
+  grid-template-columns:1fr 1fr 1fr;
+  gap:10px;
+  padding:16px 24px;
+  font-size:0.92rem;
+}
+.mg-footer p:last-child{
+  text-align:right;
+}
+
+@media (max-width: 900px){
+  .mg-title-row{grid-template-columns:1fr;}
+  .mg-fee-box{max-width:320px;}
+  .mg-grid{grid-template-columns:1fr; gap:10px;}
+  .mg-footer{grid-template-columns:1fr; text-align:center;}
+  .mg-footer p:last-child{text-align:center;}
+}
+@media (max-width: 620px){
+  .meet-page{padding:52px 0 64px;}
+  .mg-frame{padding:10px;}
+  .mg-header{padding:24px 16px 14px;}
+  .mg-script{font-size:3.4rem;}
+  .mg-title-row,
+  .mg-grid{padding-left:18px; padding-right:18px;}
+  .mg-subtitle{font-size:0.95rem;}
+  .mg-block h2{font-size:1.45rem;}
+  .mg-block p,
+  .mg-block li,
+  .mg-block small{font-size:0.95rem;}
+}
