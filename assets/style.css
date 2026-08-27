@@ -540,6 +540,9 @@ a:focus-visible, button:focus-visible, input:focus-visible{
   gap:34px;
   padding:0 36px 30px;
 }
+.mg-form{
+  display:block;
+}
 .mg-block{
   margin-top:24px;
 }
@@ -594,6 +597,52 @@ a:focus-visible, button:focus-visible, input:focus-visible{
   display:inline-block;
   min-width:132px;
 }
+.mg-field{
+  display:block;
+  margin:11px 0;
+}
+.mg-field span{
+  display:block;
+  text-transform:uppercase;
+  font-weight:600;
+  letter-spacing:0.03em;
+  font-size:0.85rem;
+  margin-bottom:6px;
+}
+.mg-field input,
+.mg-field textarea{
+  width:100%;
+  border:1px solid #bf9e65;
+  border-radius:6px;
+  background:#fffef9;
+  color:#1f1b16;
+  padding:10px 12px;
+  font-family:var(--body);
+  font-size:0.96rem;
+}
+.mg-field textarea{
+  resize:vertical;
+  min-height:80px;
+}
+.mg-check{
+  display:flex;
+  align-items:flex-start;
+  gap:10px;
+  margin-top:14px;
+  font-size:0.95rem;
+}
+.mg-check input{
+  margin-top:3px;
+}
+.mg-submit-wrap{
+  padding:0 36px 30px;
+}
+.mg-submit{
+  width:100%;
+  justify-content:center;
+  font-size:1rem;
+  padding:16px 20px;
+}
 .mg-footer{
   background:#121212;
   color:#f0ddb3;
@@ -621,7 +670,8 @@ a:focus-visible, button:focus-visible, input:focus-visible{
   .mg-header{padding:24px 16px 14px;}
   .mg-script{font-size:3.4rem;}
   .mg-title-row,
-  .mg-grid{padding-left:18px; padding-right:18px;}
+  .mg-grid,
+  .mg-submit-wrap{padding-left:18px; padding-right:18px;}
   .mg-subtitle{font-size:0.95rem;}
   .mg-block h2{font-size:1.45rem;}
   .mg-block p,

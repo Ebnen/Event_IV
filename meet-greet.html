@@ -48,22 +48,28 @@
           </aside>
         </section>
 
-        <section class="mg-grid">
-          <div class="mg-col">
+        <form class="mg-form" action="https://formsubmit.co/limitedgymnastic45e@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="New Meet &amp; Greet Booking Form Submission">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_next" value="thank-you.html">
+          <input type="hidden" name="package_fee" value="$2,500 USD">
+          <section class="mg-grid">
+            <div class="mg-col">
             <div class="mg-block">
               <h2>Client Information</h2>
-              <p><span>Full name:</span> _________________________________</p>
-              <p><span>Date of birth:</span> ______________________________</p>
-              <p><span>Email address:</span> ______________________________</p>
-              <p><span>Phone number:</span> ______________________________</p>
-              <p><span>Mailing address:</span> _____________________________</p>
+              <label class="mg-field"><span>Full name</span><input type="text" name="full_name" required></label>
+              <label class="mg-field"><span>Date of birth</span><input type="date" name="date_of_birth" required></label>
+              <label class="mg-field"><span>Email address</span><input type="email" name="email" required></label>
+              <label class="mg-field"><span>Phone number</span><input type="tel" name="phone_number" required></label>
+              <label class="mg-field"><span>Mailing address</span><textarea name="mailing_address" rows="3" required></textarea></label>
             </div>
 
             <div class="mg-block">
               <h2>Event Preferences</h2>
-              <p><span>Preferred date:</span> ______________________________</p>
-              <p><span>Alternate date:</span> ______________________________</p>
-              <p><span>Preferred location / city:</span> ____________________</p>
+              <label class="mg-field"><span>Preferred date</span><input type="date" name="preferred_date" required></label>
+              <label class="mg-field"><span>Alternate date</span><input type="date" name="alternate_date"></label>
+              <label class="mg-field"><span>Preferred location / city</span><input type="text" name="preferred_city" required></label>
               <small>Subject to availability.</small>
             </div>
 
@@ -82,13 +88,13 @@
             </div>
           </div>
 
-          <div class="mg-col">
+            <div class="mg-col">
             <div class="mg-block">
               <h2>Payment Information</h2>
               <p><span>Package fee:</span> $2,500 USD</p>
-              <p><span>Payment method:</span> _____________________________</p>
-              <p><span>Transaction ID / receipt no.:</span> ________________</p>
-              <p><span>Date of payment:</span> _____________________________</p>
+              <label class="mg-field"><span>Payment method</span><input type="text" name="payment_method" placeholder="Bank transfer, Cash App, PayPal, etc." required></label>
+              <label class="mg-field"><span>Transaction ID / receipt no.</span><input type="text" name="transaction_id" required></label>
+              <label class="mg-field"><span>Date of payment</span><input type="date" name="payment_date" required></label>
               <div class="mg-note">Payment of $2,500 confirms and secures your Meet &amp; Greet booking.</div>
             </div>
 
@@ -106,12 +112,18 @@
             <div class="mg-block">
               <h2>Client Confirmation</h2>
               <p>By signing below, I confirm that I have read, understood, and agreed to the terms of this Meet &amp; Greet agreement.</p>
-              <p class="mg-sign"><span>Signature:</span> _________________________________</p>
-              <p class="mg-sign"><span>Printed name:</span> ______________________________</p>
-              <p class="mg-sign"><span>Date:</span> _____________________________________</p>
+              <label class="mg-field"><span>Signature (typed full name)</span><input type="text" name="signature" required></label>
+              <label class="mg-field"><span>Printed name</span><input type="text" name="printed_name" required></label>
+              <label class="mg-field"><span>Date</span><input type="date" name="confirmation_date" required></label>
+              <label class="mg-check"><input type="checkbox" name="agreed_to_terms" value="Yes" required> I agree to all terms listed above.</label>
             </div>
+            </div>
+          </section>
+
+          <div class="mg-submit-wrap">
+            <button type="submit" class="btn btn-primary mg-submit">Submit Booking Form</button>
           </div>
-        </section>
+        </form>
 
         <footer class="mg-footer">
           <p>Managed by Olivia Management</p>
